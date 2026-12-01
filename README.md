@@ -1,6 +1,6 @@
 # Canary DUX Plugins
 
-Plugins for [Dux Shell](https://github.com/duxlabs-dev/dux-shell). Each plugin has its own repository; this one pulls them in as submodules so they can be cloned and linked in one go.
+Plugins for [Dux Modular Shell](https://github.com/duxlabs-dev/dux-shell). Each plugin has its own repository; this one pulls them in as submodules so they can be cloned and linked in one go.
 
 | Plugin | ID | Repository | What it does |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Plugins for [Dux Shell](https://github.com/duxlabs-dev/dux-shell). Each plugin h
 
 ## Installation
 
-Clone with the submodules and link the plugins you want into the Dux Shell plugins folder:
+Clone with the submodules and link the plugins you want into the Dux Modular Shell plugins folder:
 
 ```bash
 git clone --recurse-submodules https://github.com/CacaoCanary/Canary-DUX-Plugins.git
